@@ -7579,22 +7579,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"audit-ci@npm:7.1.0":
-  version: 7.1.0
-  resolution: "audit-ci@npm:7.1.0"
+"audit-ci@npm:7.1.1":
+  version: 7.1.1
+  resolution: "audit-ci@npm:7.1.1"
   dependencies:
-    cross-spawn: "npm:^7.0.3"
+    cross-spawn: "npm:^7.1.0"
     escape-string-regexp: "npm:^4.0.0"
     event-stream: "npm:4.0.1"
     jju: "npm:^1.4.0"
     jsonstream-next: "npm:^3.0.0"
     readline-transform: "npm:1.0.0"
-    semver: "npm:^7.0.0"
+    semver: "npm:^7.8.6"
     tslib: "npm:^2.0.0"
     yargs: "npm:^17.0.0"
   bin:
     audit-ci: dist/bin.js
-  checksum: 10c0/834b42111eb576640bdac547199e5956240eab275a64d95488dd82ddc9f4ad740d10bb8e7928e2a4e8abea097c6be574e6f54c5253f1969c52abc86742ac4721
+  checksum: 10c0/82e5f19d355bbf158295a50626fe840924b5963866f004dbd78b15185cc4edb5732a65c423cb0b06d527c5f8b3736d2eda1e9483d8e277796afd8c96dbca8460
   languageName: node
   linkType: hard
 
@@ -8986,7 +8986,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
+"cross-spawn@npm:^7.0.2, cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6, cross-spawn@npm:^7.1.0":
   version: 7.1.2
   resolution: "cross-spawn@npm:7.1.2"
   dependencies:
@@ -16997,7 +16997,7 @@ __metadata:
     "@commitlint/prompt": "npm:21.0.2"
     "@package/markdownlint-config": "workspace:*"
     "@package/prettier-config": "workspace:*"
-    audit-ci: "npm:7.1.0"
+    audit-ci: "npm:7.1.1"
     commitizen: "npm:4.3.1"
     husky: "npm:9.1.7"
     libyear: "npm:0.9.3"
@@ -17316,7 +17316,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.0.0, semver@npm:^7.1.2, semver@npm:^7.3.4, semver@npm:^7.3.5, semver@npm:^7.3.6, semver@npm:^7.3.7, semver@npm:^7.3.8, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.6.0, semver@npm:^7.6.2, semver@npm:^7.6.3, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.0, semver@npm:^7.8.5":
+"semver@npm:^7.1.2, semver@npm:^7.3.4, semver@npm:^7.3.5, semver@npm:^7.3.6, semver@npm:^7.3.7, semver@npm:^7.3.8, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.6.0, semver@npm:^7.6.2, semver@npm:^7.6.3, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.0, semver@npm:^7.8.5, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
