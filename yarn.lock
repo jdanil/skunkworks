@@ -375,7 +375,7 @@ __metadata:
     prettier: "npm:3.8.4"
     pretty-quick: "npm:4.2.2"
     rimraf: "npm:6.1.3"
-    solid-js: "npm:1.9.13"
+    solid-js: "npm:2.0.5"
     style-loader: "npm:4.0.0"
     ts-jest: "npm:29.4.11"
     ts-loader: "npm:9.6.1"
@@ -4507,6 +4507,13 @@ __metadata:
   dependencies:
     "@sinonjs/commons": "npm:^3.0.1"
   checksum: 10c0/9f06d62e6c23bd1a2ac32ef1e06bff3caef6d477c7422e17d93cf43abb5cd38f0f2757df2dc5cf4afb151de7cd7c694581a340996fa3dbd02ed45e2d3c0cbbc1
+  languageName: node
+  linkType: hard
+
+"@solidjs/signals@npm:^2.0.5":
+  version: 2.0.5
+  resolution: "@solidjs/signals@npm:2.0.5"
+  checksum: 10c0/b3c8ffa725c052aec006d03053bb4c56e5f06290121f101a5fbaef6ea27c238992dd3b8138327ae5938815ac0014103ef975f1ac318129aa307c80a4a0cb0202
   languageName: node
   linkType: hard
 
@@ -9119,7 +9126,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"csstype@npm:^3.0.2, csstype@npm:^3.1.0, csstype@npm:^3.1.2, csstype@npm:^3.2.3":
+"csstype@npm:^3.0.2, csstype@npm:^3.1.2, csstype@npm:^3.2.3":
   version: 3.2.4
   resolution: "csstype@npm:3.2.4"
   checksum: 10c0/29568f520e1e47b2e6e88e2cffe3b5369f08c1245c73e69595623cafb38816bd353387e0d665ce4330cfe2c9244f2a4671abe761cbd0b535bc27fab12b6b8a25
@@ -17346,19 +17353,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"seroval-plugins@npm:~1.5.0":
-  version: 1.5.6
-  resolution: "seroval-plugins@npm:1.5.6"
+"seroval-plugins@npm:^1.8.0":
+  version: 1.9.0
+  resolution: "seroval-plugins@npm:1.9.0"
   peerDependencies:
-    seroval: ^1.0
-  checksum: 10c0/35a09f943976b146196eeed11b574b85f76f9fbbff709de682510b5790a65a45262dce3f669e1ef08082cde70cc756bd3c3e2c24d18fad2fc9e2a6641f6f2ede
+    seroval: ^1.8.0
+  checksum: 10c0/10aeab93a93312bae367188dcc88b33dca458fd0bf1da12d4dbf2b3d308c59bf2511a0f2db00d72144ce81bd3b297f91cef153dddeb98711b9360891698e4bd7
   languageName: node
   linkType: hard
 
-"seroval@npm:~1.5.0":
-  version: 1.5.6
-  resolution: "seroval@npm:1.5.6"
-  checksum: 10c0/47e4fb25305bf05fdf300cac6b0d4aaaaf1e12f15c819195afcdf512d88901a3f1f7754ac5a2de740cc0bb04e912c653fbf0129fb3e4c81ce12809e6aa5815e3
+"seroval@npm:^1.8.0":
+  version: 1.9.0
+  resolution: "seroval@npm:1.9.0"
+  checksum: 10c0/18811fde6260828fd3d38c034bdd29aa626c673951572cf65c2d197da3f198464d2407e0c2592ff754e8e4600ab785500ba403c50a2d48d4a209687ad1de2b19
   languageName: node
   linkType: hard
 
@@ -17588,14 +17595,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"solid-js@npm:1.9.13":
-  version: 1.9.13
-  resolution: "solid-js@npm:1.9.13"
+"solid-js@npm:2.0.5":
+  version: 2.0.5
+  resolution: "solid-js@npm:2.0.5"
   dependencies:
-    csstype: "npm:^3.1.0"
-    seroval: "npm:~1.5.0"
-    seroval-plugins: "npm:~1.5.0"
-  checksum: 10c0/1c407da820435771ec6fd65e605fd804fc1faf74ee84af2d3dce2bc5c223563017a9e15746eb86d27237e6d0d6ac8660685c560eb1f1decdc6f3c7b913927928
+    "@solidjs/signals": "npm:^2.0.5"
+    seroval: "npm:^1.8.0"
+    seroval-plugins: "npm:^1.8.0"
+  checksum: 10c0/c39f473fe38991b69c1743d2f342088263a9e88013b3b68e6b57cd645facac6c82c9b10c874580b00510d61080bfdf4123eb3311accff78fe21edd51f1c29aa4
   languageName: node
   linkType: hard
 
